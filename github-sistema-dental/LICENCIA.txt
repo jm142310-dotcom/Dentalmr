@@ -1,0 +1,7 @@
+Copyright (c) 2026 [TU NOMBRE]. Todos los derechos reservados.
+
+Este software es de uso privado. No se permite copiarlo, modificarlo,
+redistribuirlo ni revenderlo sin autorización escrita de su autor.
+
+(Texto de referencia. Ponle tu nombre y, si vas a vender el sistema, pide a
+un abogado que revise la licencia y el contrato de uso.)
